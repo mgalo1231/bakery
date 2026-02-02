@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAL Boulangerie</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Inspiration&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 加载页面 -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-location">代官山</span>
+                <h1 class="loader-brand">HAL</h1>
+                <p class="loader-sub">Boulangerie</p>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 固定右上角菜单按钮 -->
+    <button class="menu-btn" aria-label="メニュー">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+    </button>
+
+    <!-- 全屏导航菜单 -->
+    <nav class="fullscreen-nav">
+        <button class="nav-close" aria-label="閉じる">
+            <span class="close-line"></span>
+            <span class="close-line"></span>
+        </button>
+        
+        <div class="nav-content">
+            <div class="nav-brand">
+                <span class="nav-location">代官山</span>
+                <h2 class="nav-brand-name">HAL</h2>
+                <p class="nav-brand-sub">Boulangerie</p>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link"><span class="nav-link-en">home</span><span class="nav-link-ja">ホーム</span></a></li>
+                <li><a href="#story" class="nav-link"><span class="nav-link-en">story</span><span class="nav-link-ja">ストーリー</span></a></li>
+                <li><a href="#news" class="nav-link"><span class="nav-link-en">news</span><span class="nav-link-ja">ニュース</span></a></li>
+                <li><a href="#menu" class="nav-link"><span class="nav-link-en">menu</span><span class="nav-link-ja">メニュー</span></a></li>
+                <li><a href="#address" class="nav-link"><span class="nav-link-en">address</span><span class="nav-link-ja">アドレス</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-visual" id="home">
+        <div class="hero-section">
+            <!-- Logo居中显示 -->
+            <div class="logo-container">
+                <img src="images/logo.svg" alt="HAL Boulangerie Logo" class="center-logo">
+            </div>
+            
+            <div class="image-container left-container">
+                <div class="image-slider left-slider">
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/l1.png" alt=""></div>
+                    </div>
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/l2.png" alt=""></div>
+                    </div>
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/l3.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="image-container right-container">
+                <div class="image-slider right-slider">
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/r1.png" alt=""></div>
+                    </div>
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/r2.png" alt=""></div>
+                    </div>
+                    <div class="slide">
+                        <div class="placeholder-image"><img src="images/r3.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- STORY区域 - 包装层用于sticky -->
+    <div class="story-wrapper">
+        <section class="story-section" id="story">
+            <!-- 模糊文字背景 -->
+            <div class="blur-text-background">
+                <div class="blur-text blur-text-1">HAL</div>
+                <div class="blur-text blur-text-2">BOULANGERIE</div>
+                <div class="blur-text blur-text-3">STORY</div>
+            </div>
+            
+            <!-- 内容卡片 -->
+            <div class="story-content">
+                <div class="story-card">
+                    <!-- 左上装饰字（用于后期微调位置/字体） -->
+                    <div class="story-role">Baker</div>
+
+                    <!-- 左侧文字框（矩形div，便于后期调整） -->
+                    <div class="story-textbox">
+                        <div class="story-title">Marc Delacroix</div>
+                        <div class="story-name-ja">マーク・ドゥラクロワ</div>
+
+                        <div class="story-desc">
+                            <p>ヨーロッパ出身のブーランジェ、マーク・ドゥラクロワは、</p>
+                            <p>伝統的なパン作りを学び、長年にわたり経験を積んできました。</p>
+                            <p>日本の食文化、日常に寄り添う丁寧なものづくりに魅了され、</p>
+                            <p>東京・代官山に Boulangerie HAL をオープンしました。</p>
+                            <br>
+                            <p>素材本来の味を大切にし、</p>
+                            <p>発酵や焼き加減まで一つひとつ丁寧に向きあることを信条としています。</p>
+                            <p>毎日の食卓に自然と馴染み、</p>
+                            <p>安心して食べ続けられるパンをお届けすることを目指しています。</p>
+                        </div>
+                    </div>
+
+                    <!-- 右侧图片框（100%圆角长方形div，便于后期调整） -->
+                    <div class="story-photo" style="background-image: url('images/baker.png');"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- NEWS区域 - 包装层用于sticky -->
+    <div class="news-wrapper">
+        <section class="news-section" id="news">
+            <div class="news-container">
+                <div class="news-header animate-on-enter animate-fade-up">
+                    <h2 class="news-title-en">NEWS</h2>
+                    <p class="news-title-ja">ニュース</p>
+                </div>
+                
+                <div class="news-list">
+                    <article class="news-item-simple animate-on-enter animate-fade-up delay-1">
+                        <time class="news-date-simple">2022.11.30</time>
+                        <p class="news-text-simple">フランス　オーベルニュ地方の伝統パンや郷土料理の惣菜パンなどを販売するオーベルニュ地方フェアを開催いたします。</p>
+                        <span class="news-arrow">→</span>
+                    </article>
+                    
+                    <article class="news-item-simple animate-on-enter animate-fade-up delay-2">
+                        <time class="news-date-simple">2022.11.16</time>
+                        <p class="news-text-simple">ご好評いただいております、デザートに、季節限定でオレンジを使用したデザートが加わります。</p>
+                        <span class="news-arrow">→</span>
+                    </article>
+                    
+                    <article class="news-item-simple animate-on-enter animate-fade-up delay-3">
+                        <time class="news-date-simple">2022.11.08</time>
+                        <p class="news-text-simple">名産ブルーチーズ「フルム・ダンベール」を使ったパンや郷土料理をアレンジした惣菜パンなど、フェア限定商品をご用意しております。</p>
+                        <span class="news-arrow">→</span>
+                    </article>
+                </div>
+                
+                <div class="news-more animate-on-enter animate-fade-up delay-4">
+                    <a href="#" class="more-link">
+                        <span>MORE</span>
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- MENU区域 - 包装层用于sticky -->
+    <div class="menu-wrapper">
+        <section class="menu-section" id="menu">
+            <div class="menu-container">
+            <div class="menu-header animate-on-enter animate-fade-up">
+                <h2 class="menu-title-en">MENU</h2>
+                <p class="menu-title-ja">メニュー</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Row 1 -->
+                <div class="menu-item animate-on-enter animate-scale delay-1">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Country Bread</span>
+                        <img src="images/menu1.png" alt="カントリーブレッド" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 85%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 90%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 30%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">245kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">カントリーブレッド</h3>
+                    <p class="menu-item-description">
+                        小麦の風味をしっかりと感じられる、<br>
+                        外は香ばしく中はもっちりとした食感のカンパーニュ。<br>
+                        食事パンとして、毎日の食卓に合わせやすい一品です。
+                    </p>
+                    <p class="menu-item-price">¥480（税込）</p>
+                </div>
+                
+                <div class="menu-item animate-on-enter animate-scale delay-2">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Pain au Chocolat</span>
+                        <img src="images/menu2.png" alt="パン・オ・ショコラ" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 95%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 80%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 75%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">320kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">パン・オ・ショコラ</h3>
+                    <p class="menu-item-description">
+                        バターの香り豊かなクロワッサン生地に、<br>
+                        ビターなチョコレートを包み込みました。<br>
+                        軽い食感で、朝食やコーヒータイムにもおすすめです。
+                    </p>
+                    <p class="menu-item-price">¥320（税込）</p>
+                </div>
+                
+                <div class="menu-item animate-on-enter animate-scale delay-3">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Croissant</span>
+                        <img src="images/menu3.png" alt="クロワッサン" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 100%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 95%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 40%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">280kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">クロワッサン</h3>
+                    <p class="menu-item-description">
+                        幾層にも折り重ねた生地を丁寧に焼き上げた、<br>
+                        外はサクッと中はしっとりしたクロワッサン。<br>
+                        シンプルだからこそ、素材の良さが際立ちます。
+                    </p>
+                    <p class="menu-item-price">¥300（税込）</p>
+                </div>
+                
+                <!-- Row 2 -->
+                <div class="menu-item animate-on-enter animate-scale delay-4">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Rustic Sourdough</span>
+                        <img src="images/menu4.png" alt="ルスティック・サワードウ" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 90%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 85%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 15%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">210kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">ルスティック・サワードウ</h3>
+                    <p class="menu-item-description">
+                        長時間発酵によって生まれる、<br>
+                        ほどよい酸味と深い小麦の風味が特徴のサワードウ。<br>
+                        外はしっかり、中は気泡のある軽やかな食感です。
+                    </p>
+                    <p class="menu-item-price">¥520（税込）</p>
+                </div>
+                
+                <div class="menu-item animate-on-enter animate-scale delay-5">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Pain de Campagne</span>
+                        <img src="images/menu5.png" alt="パン・ド・カンパーニュ" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 88%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 82%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 20%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">230kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">パン・ド・カンパーニュ</h3>
+                    <p class="menu-item-description">
+                        ライ麦をブレンドした生地を高温で焼き上げた、<br>
+                        香ばしさが際立つ田舎風パン。<br>
+                        チーズやハムとの相性も良く、<br>
+                        食事パンとしておすすめです。
+                    </p>
+                    <p class="menu-item-price">¥560（税込）</p>
+                </div>
+                
+                <div class="menu-item animate-on-enter animate-scale delay-6">
+                    <div class="menu-item-image-wrapper">
+                        <span class="menu-item-label">Raisin Bread</span>
+                        <img src="images/menu6.png" alt="レーズンブレッド" class="menu-item-image">
+                        <div class="menu-stats">
+                            <div class="stat-item"><span class="stat-label">香り</span><div class="stat-bar"><div class="stat-fill" style="width: 75%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">食感</span><div class="stat-bar"><div class="stat-fill" style="width: 70%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">甘さ</span><div class="stat-bar"><div class="stat-fill" style="width: 65%"></div></div></div>
+                            <div class="stat-item"><span class="stat-label">カロリー</span><span class="stat-value">290kcal</span></div>
+                        </div>
+                    </div>
+                    <h3 class="menu-item-name">レーズンブレッド</h3>
+                    <p class="menu-item-description">
+                        ほんのり甘みのある生地に、<br>
+                        ジューシーなレーズンをたっぷり練り込みました。<br>
+                        そのままでも、軽くトーストしても、<br>
+                        美味しくお召しあがりいただけます。
+                    </p>
+                    <p class="menu-item-price">¥360（税込）</p>
+                </div>
+            </div>
+            
+            <div class="menu-more animate-on-enter animate-fade-up delay-8">
+                <a href="#" class="more-link">
+                    <span>MORE</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <!-- ADDRESS区域 - 包装层用于sticky -->
+    <div class="address-wrapper">
+        <section class="address-section" id="address">
+            <div class="address-container">
+                <div class="address-header animate-on-enter animate-fade-up">
+                    <h2 class="address-title-en">ADDRESS</h2>
+                    <p class="address-title-ja">アドレス</p>
+                </div>
+                
+                <div class="address-content">
+                    <div class="address-map animate-on-enter animate-fade-left delay-2">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.201903024235!2d139.7014682!3d35.6473969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b45f5246c09%3A0x4e74348bdc5a5246!2s29-18%20Sarugakuch%C5%8D%2C%20Shibuya%2C%20Tokyo%20150-0033!5e0!3m2!1szh-CN!2sjp!4v1769551557325!5m2!1szh-CN!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <div class="address-info animate-on-enter animate-fade-right delay-3">
+                        <h3 class="shop-name">Boulangerie HAL</h3>
+                        
+                        <div class="info-item">
+                            <p class="info-text">東京都渋谷区猿楽町29-18</p>
+                        </div>
+                        
+                        <div class="info-item">
+                            <p class="info-text">電話：03-3344-1010</p>
+                        </div>
+                        
+                        <div class="info-item access-info">
+                            <p class="info-text">東急東横線「代官山駅」下車　徒歩3分</p>
+                            <p class="info-text">東急東横線・地下鉄日比谷線「中目黒駅」下車　徒歩7分</p>
+                            <p class="info-text">JR山手線・JR埼京線・地下鉄日比谷線「恵比寿駅」下車　徒歩10分</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- お問い合わせ & カレンダー -->
+            <div class="contact-calendar-section">
+                <div class="contact-calendar-container">
+                    <!-- 左側：お問い合わせフォーム -->
+                    <div class="contact-form-wrapper">
+                        <div class="section-header">
+                            <h2 class="section-title-en">Contact</h2>
+                            <p class="section-title-ja">お問い合わせ</p>
+                        </div>
+                        
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name">お名前 <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" required placeholder="山田 太郎">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">メールアドレス <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required placeholder="example@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">電話番号</label>
+                                <input type="tel" id="phone" name="phone" placeholder="03-1234-5678">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">件名 <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">選択してください</option>
+                                    <option value="reservation">ご予約について</option>
+                                    <option value="product">商品について</option>
+                                    <option value="event">イベントについて</option>
+                                    <option value="other">その他</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">メッセージ <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="5" required placeholder="お問い合わせ内容をご記入ください"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">送信する</button>
+                        </form>
+                    </div>
+                    
+                    <!-- 右側：カレンダー -->
+                    <div class="calendar-wrapper">
+                        <div class="section-header">
+                            <h2 class="section-title-en">Calendar</h2>
+                            <p class="section-title-ja">営業カレンダー</p>
+                        </div>
+                        
+                        <div class="calendar-container">
+                            <div class="calendar-header">
+                                <button class="calendar-nav prev-month">&lt;</button>
+                                <span class="calendar-month-year"></span>
+                                <button class="calendar-nav next-month">&gt;</button>
+                            </div>
+                            <div class="calendar-weekdays">
+                                <span>日</span>
+                                <span>月</span>
+                                <span>火</span>
+                                <span>水</span>
+                                <span>木</span>
+                                <span>金</span>
+                                <span>土</span>
+                            </div>
+                            <div class="calendar-days"></div>
+                        </div>
+                        
+                        <div class="calendar-legend">
+                            <div class="legend-item">
+                                <span class="legend-dot closed"></span>
+                                <span>定休日</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot new-product"></span>
+                                <span>新商品</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot event"></span>
+                                <span>イベント</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot anniversary"></span>
+                                <span>記念日</span>
+                            </div>
+                        </div>
+                        
+                        <!-- 当月イベント詳細 -->
+                        <div class="calendar-events">
+                            <h3 class="events-title">今月のお知らせ</h3>
+                            <ul class="events-list"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer 放在 address-section 内部 -->
+            <footer class="site-footer">
+                <div class="footer-container">
+                    <div class="footer-left">
+                        <div class="footer-logo">
+                            <span class="footer-location">代官山</span>
+                            <h2 class="footer-brand">HAL</h2>
+                            <p class="footer-brand-sub">Boulangerie</p>
+                        </div>
+                        
+                        <div class="footer-info">
+                            <div class="footer-hours">
+                                <p class="footer-label">OPEN</p>
+                                <p>平日：10:00-20:00</p>
+                                <p>土日祝：10:00-21:00</p>
+                                <p>定休日：毎週・木</p>
+                            </div>
+                            
+                            <div class="footer-address">
+                                <p>〒150-0033</p>
+                                <p>東京都渋谷区猿楽町29-18</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <nav class="footer-nav">
+                        <a href="#home" class="footer-nav-link">HOME</a>
+                        <a href="#story" class="footer-nav-link">STORY</a>
+                        <a href="#news" class="footer-nav-link">NEWS</a>
+                        <a href="#menu" class="footer-nav-link">MENU</a>
+                        <a href="#address" class="footer-nav-link">ADDRESS</a>
+                    </nav>
+                </div>
+                
+                <p class="footer-copyright">Copyright © 2026</p>
+            </footer>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
